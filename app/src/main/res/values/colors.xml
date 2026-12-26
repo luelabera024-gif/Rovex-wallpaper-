@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="rovix_void">#FF02040A</color>
+    <color name="rovix_obsidian">#FF060A14</color>
+    <color name="rovix_cobalt">#FF2979FF</color>
+    <color name="rovix_electric">#FF00D1FF</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

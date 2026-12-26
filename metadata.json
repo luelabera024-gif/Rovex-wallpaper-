@@ -1,0 +1,6 @@
+{
+  "name": "Rovix Flow",
+  "description": "Offline HD & 4K wallpaper studio featuring 100 curated wallpapers across Nature, Cars, Luxury, Technology, Abstract, and AMOLED categories with search, favorites, download, share, and instant wallpaper apply.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
